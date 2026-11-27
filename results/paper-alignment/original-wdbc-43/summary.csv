@@ -1,0 +1,2 @@
+dataset,scenario,clients,seed,method,round,train_accuracy,test_accuracy,test_macro_f1,test_loss,seconds
+wdbc,iid,2,43,DAQFL,200,0.5302197802197802,0.5221238938053098,0.5190731399747793,0.2701626874102263,10.317788799991831

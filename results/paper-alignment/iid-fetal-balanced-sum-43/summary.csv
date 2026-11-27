@@ -1,0 +1,2 @@
+dataset,scenario,clients,seed,method,round,train_accuracy,test_accuracy,test_macro_f1,test_loss,seconds
+fetal,iid,2,43,DAQFL,200,0.41734019103600295,0.4329411764705882,0.3044463263925296,0.3614697388920708,11.131761299999198

@@ -1,0 +1,2 @@
+seed,state_pairs,fidelity_bins,haar_kl,mean_meyer_wallach
+42,10000,50,0.19074774013199988,0.8382889302862304

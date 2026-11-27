@@ -1,0 +1,114 @@
+﻿{
+    "version":  "2.0.0",
+    "tasks":  [
+                  {
+                      "label":  "DAQFL: Run quick demo",
+                      "type":  "process",
+                      "command":  "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+                      "args":  [
+                                   "${workspaceFolder}/daqfl.py",
+                                   "--scenario",
+                                   "suite",
+                                   "--out",
+                                   "${workspaceFolder}/results/vscode-demo"
+                               ],
+                      "problemMatcher":  [
+
+                                         ],
+                      "group":  {
+                                    "kind":  "build",
+                                    "isDefault":  true
+                                }
+                  },
+                  {
+                      "label":  "DAQFL: Run Table I schedule",
+                      "type":  "process",
+                      "command":  "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+                      "args":  [
+                                   "${workspaceFolder}/daqfl.py",
+                                   "--scenario",
+                                   "suite",
+                                   "--rounds",
+                                   "200",
+                                   "--local-steps",
+                                   "30",
+                                   "--server-rate",
+                                   "0.01",
+                                   "--out",
+                                   "${workspaceFolder}/results/vscode-table-i"
+                               ],
+                      "problemMatcher":  [
+
+                                         ]
+                  },
+                  {
+                      "label":  "DAQFL: Analyze circuit",
+                      "type":  "process",
+                      "command":  "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+                      "args":  [
+                                   "${workspaceFolder}/circuit_analysis.py",
+                                   "--out",
+                                   "${workspaceFolder}/results/vscode-circuit"
+                               ],
+                      "problemMatcher":  [
+
+                                         ]
+                  },
+                  {
+                      "label":  "DAQFL: Run validation-selected wdbc suite",
+                      "type":  "process",
+                      "command":  "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+                      "args":  [
+                                   "${workspaceFolder}/daqfl.py",
+                                   "--dataset",
+                                   "wdbc",
+                                   "--scenario",
+                                   "suite",
+                                   "--rounds",
+                                   "200",
+                                   "--local-steps",
+                                   "30",
+                                   "--server-rate",
+                                   "0.01",
+                                   "--client-gradient",
+                                   "sum",
+                                   "--readout",
+                                   "original",
+                                   "--daqfl-only",
+                                   "--out",
+                                   "${workspaceFolder}/results/vscode-selected-wdbc"
+                               ],
+                      "problemMatcher":  [
+
+                                         ]
+                  },
+                  {
+                      "label":  "DAQFL: Run validation-selected fetal suite",
+                      "type":  "process",
+                      "command":  "C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt/dependencies/python/python.exe",
+                      "args":  [
+                                   "${workspaceFolder}/daqfl.py",
+                                   "--dataset",
+                                   "fetal",
+                                   "--scenario",
+                                   "suite",
+                                   "--rounds",
+                                   "200",
+                                   "--local-steps",
+                                   "30",
+                                   "--server-rate",
+                                   "0.01",
+                                   "--client-gradient",
+                                   "sum",
+                                   "--readout",
+                                   "balanced",
+                                   "--daqfl-only",
+                                   "--out",
+                                   "${workspaceFolder}/results/vscode-selected-fetal"
+                               ],
+                      "problemMatcher":  [
+
+                                         ]
+                  }
+              ]
+}

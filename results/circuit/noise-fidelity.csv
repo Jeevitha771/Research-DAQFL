@@ -1,0 +1,17 @@
+seed,states,channels,per_wire_probability,mean_fidelity
+42,256,bit_flip,0,1.0
+42,256,bit_flip,0.01,0.9652785869295972
+42,256,bit_flip,0.05,0.8367045614722122
+42,256,bit_flip,0.1,0.697826998966209
+42,256,phase_flip,0,1.0
+42,256,phase_flip,0.01,0.9615739867429958
+42,256,phase_flip,0.05,0.8204948263355979
+42,256,phase_flip,0.1,0.6703646262787498
+42,256,amplitude_damping,0,1.0
+42,256,amplitude_damping,0.01,0.9815158697875248
+42,256,amplitude_damping,0.05,0.909840713739497
+42,256,amplitude_damping,0.1,0.8252371895389856
+42,256,bit_flip+phase_flip+amplitude_damping,0,1.0
+42,256,bit_flip+phase_flip+amplitude_damping,0.01,0.9112439405627875
+42,256,bit_flip+phase_flip+amplitude_damping,0.05,0.6289196364062069
+42,256,bit_flip+phase_flip+amplitude_damping,0.1,0.39919268408037634

@@ -1,0 +1,7 @@
+dataset,readout,client_gradient,validation_accuracy,validation_macro_f1,selected
+wdbc,original,mean,0.5978260869565217,0.5930504020855722,False
+wdbc,original,sum,0.7644927536231884,0.7525305624169096,True
+fetal,original,mean,0.1754901960784314,0.16158592318920942,False
+fetal,original,sum,0.3490196078431373,0.240614881890421,False
+fetal,balanced,mean,0.3509803921568628,0.274231187880004,False
+fetal,balanced,sum,0.4774509803921569,0.3250887872833755,True
