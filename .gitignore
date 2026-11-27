@@ -3,5 +3,3 @@ __pycache__/
 *.py[cod]
 .env
 .env.*
-/data/fetal_health.csv
-/data/wdbc.data

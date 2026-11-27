@@ -52,7 +52,7 @@ To rerun the selected settings, choose **DAQFL: Run validation-selected wdbc sui
 
 ## Data sources
 
-For a fresh clone, create a `data` folder beside `daqfl.py`. Extract `wdbc.data` from the UCI Wisconsin Diagnostic download and `fetal_health.csv` from the Kaggle Fetal Health Classification download into that folder. The benchmark inputs are available from the sources below. Each run records their SHA-256 hashes in `setup.json`.
+The repository includes `data/wdbc.data` and `data/fetal_health.csv`. Each run records their SHA-256 hashes in `setup.json`. The original downloads and attribution are listed below.
 
 - Wisconsin Diagnostic Breast Cancer, Wolberg et al., UCI Machine Learning Repository, CC BY 4.0. [Dataset and citation](https://doi.org/10.24432/C5DW2B)
 - Fetal Health Classification, the CSV distributed by Larxel, derived from the UCI cardiotocography data. [Fetal Health CSV source](https://www.kaggle.com/datasets/andrewmvd/fetal-health-classification) · [UCI cardiotocography source](https://doi.org/10.24432/C51S4N)
